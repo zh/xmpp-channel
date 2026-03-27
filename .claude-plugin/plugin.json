@@ -1,0 +1,6 @@
+{
+  "name": "xmpp",
+  "description": "XMPP channel for Claude Code -- messaging bridge with allowlist-based access control. Manage via /xmpp:access.",
+  "version": "0.0.1",
+  "keywords": ["xmpp", "jabber", "messaging", "channel", "mcp"]
+}

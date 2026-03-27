@@ -1,0 +1,10 @@
+node_modules/
+bun.lock
+.env
+*.log
+
+# Local test files
+bun-xmpp-test.ts
+
+# Agency workspace (build artifacts)
+.agency-workspace/
